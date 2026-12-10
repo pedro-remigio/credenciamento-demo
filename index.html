@@ -446,6 +446,9 @@
   html[data-tema="escuro"] #faixaDemo { background: #1d1638; border-color: #7a5af5; color: #d4c8ff; }
   html[data-tema="escuro"] #faixaDemo button { background: #151a23; color: #d4c8ff; }
   html[data-tema="escuro"] #faixaDemo button.on { background: #7a5af5; color: #fff; }
+  .rodape a { color: inherit; font-weight: bold; text-decoration: underline; text-underline-offset: 2px; }
+  .rodape a:hover { color: #c00; }
+  html[data-tema="escuro"] .rodape a:hover { color: #ff7b7b; }
 </style>
 </head>
 <body>
@@ -483,7 +486,7 @@
       <button onclick="entrar()" id="btnEntrar" class="entrar">Entrar</button>
     </div>
     <div id="loginMsg" class="erro" role="alert"></div>
-    <div class="rodape">Sistema feito por Dev. Pedro Remigio</div>
+    <div class="rodape">Sistema feito por Dev. <a href="https://www.pedroremigio.com.br" target="_top" rel="noopener">Pedro Remigio</a></div>
   </div>
 </div>
 
@@ -512,7 +515,7 @@
     <div id="fs" aria-hidden="true"><div id="fsThumb"></div></div>
     <div id="fsBubble" aria-hidden="true"><b id="fsLetra"></b><span id="fsNome"></span></div>
   </div>
-  <div class="rodape">Sistema feito por Dev. Pedro Remigio</div>
+  <div class="rodape">Sistema feito por Dev. <a href="https://www.pedroremigio.com.br" target="_top" rel="noopener">Pedro Remigio</a></div>
   <div id="modalPend" role="alertdialog" aria-modal="true">
     <div class="caixa">
       <h2>⚠ Cadastro com problema</h2>
